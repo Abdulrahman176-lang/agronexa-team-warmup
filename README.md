@@ -58,12 +58,7 @@ npm run build
 
 ## Demo Account
 
-An evaluator/test account is available:
-
-- **Email:** `atf.demo@agronexa.app`
-- **Password:** `ATFdemo2026!`
-
-It is pre-populated with both open and completed tasks.
+A working demo/evaluator account is provisioned and pre-populated with both open and completed tasks. For security, the sign-in credentials are **not** published in this repository — they will be provided privately to ATF. The account remains fully active and can be used to evaluate every feature, including open and completed task views.
 
 ## Project Structure
 
