@@ -1,6 +1,8 @@
 export type Priority = 'low' | 'medium' | 'high';
 export type Status = 'open' | 'completed';
 export type StatusFilter = 'all' | 'open' | 'completed';
+export type SortKey = 'newest' | 'oldest' | 'due' | 'priority';
+
 
 export interface Task {
   id: string;
@@ -15,6 +17,17 @@ export interface Task {
   updated_at: string;
 }
 
+export type ActivityAction = 'created' | 'updated' | 'completed' | 'reopened' | 'deleted';
+
+export interface TaskActivity {
+  id: string;
+  user_id: string;
+  task_id: string | null;
+  task_title: string;
+  action: ActivityAction;
+  created_at: string;
+}
+
 export interface TaskInput {
   title: string;
   description: string;
@@ -27,4 +40,6 @@ export interface DashboardStats {
   open: number;
   completed: number;
   progress: number;
+  overdue: number;
+  dueToday: number;
 }
